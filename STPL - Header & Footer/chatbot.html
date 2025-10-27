@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinay AI Agent</title>
+    <link rel="stylesheet" href="chatbot.css">
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Floating Chat Bubble -->
+    <div id="chat-bubble" class="chat-bubble">💬</div>
+
+    <!-- Chat Container -->
+    <div id="chat-container" class="chat-container">
+        <div class="chat-header">
+            <img src="avatar-01.jpg" alt="vinay-chatbot" style="width: 10%; border-radius: 50%;">
+            <h3>Vinay AI Bot</h3>
+            <span id="close-btn" class="close-btn">&times;</span>
+        </div>
+        <div id="chat-window" class="chat-window">
+            <div class="message bot-message">
+                👋 Welcome to STPL! I'm your Vinay AI Agent.<br>
+                <button class="action-btn" onclick="handleQuickReply('Services')">Services</button>
+                <button class="action-btn" onclick="handleQuickReply('Troubleshoot')">Troubleshoot</button>
+            </div>
+        </div>
+        <div id="typing-indicator" class="typing-indicator">Vinay is typing...</div>
+        <div class="chat-input">
+            <input id="user-input" type="text" placeholder="Type a message...">
+            <button id="send-btn">Send</button>
+        </div>
+        <div class="chat-footer">
+            Powered by <a href="https://stpl.network">STPL</a> | Privacy Policy
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>

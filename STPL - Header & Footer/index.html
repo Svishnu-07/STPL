@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>STPL - Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!---********Font Style**********-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+</head>
+<body> 
+  <!-- Header -->
+  <header class="header">
+    <!-- Header container: holds logo, title, and navbar -->
+    <div class="container">
+      <!-- Brand logo -->
+      <img src="logo.png" alt="Sudhana Telecommunications logo" class="logo" />
+
+      <!-- Company title text -->
+      <h1 class="title">Sudhana Telecommunications</h1>
+
+      <!-- Primary navigation -->
+      <nav class="navbar" aria-label="Primary">
+        <!-- Hamburger icon for mobile -->
+        <div class="menu-icon" id="menu-icon" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">&#9776;</div>
+        <!-- Nav links -->
+        <ul id="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="company.html">Company</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+ <main>
+  <!-- Slider Section -->
+  <section class="slider" id="home" aria-label="Featured services carousel">
+    <div class="slides">
+      <!-- Slide 1 -->
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Cloud PBX">
+        <img src="home-background-02.png" alt="Backgroundimage-Home" />
+        <div class="caption">
+          <h2 class="stpl-tagline">Welcome to Sudhana Telecommunications</h2>
+          <p>Experience the Future of Communication with Our Your Region messaging solutions provider. Say Goodbye to Traditional Way and Embrace the Power of the STPL for Seamless, Scalable, and Cost-Effective Communication.</p>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Managed Services">
+        <img src="network-aura.png " alt="Managed IT services" />
+        <div class="caption">
+          <h2 class="it">Optimize Your IT Infrastructure with Managed Services</h2>
+          <p>IT infrastructure can be challenging and time-consuming for businesses. However, with managed services for IT infrastructure, organisations can offload the burden of day-to-day operations and maintenance to experienced professionals.</p>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Internet Leased Line">
+        <img src="network-city.jpeg" alt="Internet leased line connectivity" />
+        <div class="caption">
+          <h2>Reliable | High-Speed | Dual Redundancy Internet Leased Lines</h2>
+          <p>Experience Lightning-Fast Speeds and Unparalleled Reliability with Our Internet Leased Lines and Stay Connected with Confidence and Dependable Connectivity to Boost Your Business Efficiency with our Dedicated Internet Leased Lines.</p>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="SIP Trunking">
+        <img src="world.png" alt="SIP trunking solutions" />
+        <div class="caption">
+          <h2 class="sip">Unlock the Power of SIP Trunking</h2>
+          <p>SIP trunking offers a range of advanced features, such as auto attendants, call recording, call analytics, and real-time monitoring. These features provide valuable insights into customer behaviour, call patterns, and performance metrics, enabling you to make data-driven decisions to optimize your communication strategies.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Navigation Arrows -->
+    <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+    <button class="arrow next" aria-label="Next slide">&#10095;</button>
+    <!-- Dots Navigation -->
+    <div class="dots" role="tablist">
+      <button class="dot active" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+      <button class="dot" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+      <button class="dot" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+      <button class="dot" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+    </div>
+  </section>
+  <!---Services Section-->
+  <!-- ================= STPL Section ================= -->
+<section class="stpl-section">
+  <div class="stpl-container">
+
+    <!-- Left Side: Text -->
+    <div class="stpl-text">
+      <h3 style="text-align: center;">SUDHANA TELECOMMUNICATIONS PRIVATE LIMITED </h3>
+      <h2>
+        Internet Leased Lines, Managed Services, Cloud & Security — all in one seamless solution for your business
+      </h2>
+      <div class="stpl-buttons">
+        <a href="know-more-service.html" class="btn-primary">Know More</a>
+        <a href="business-support.html" class="btn-secondary">Get Started</a>
+      </div>
+    </div>
+
+    <!-- Right Side: Services Grid -->
+    <div class="stpl-services">
+
+      <!-- Card 1 -->
+      <div class="service-card internet">
+        <img src="Network&Connections-services.png" alt="Internet Leased Line">
+        <h3>Internet Leased Line</h3>
+        <!-- <p>Dedicated, reliable, and high-speed connectivity</p> -->
+      </div>
+
+      <!-- Card 2 -->
+      <div class="service-card sip">
+        <a href="know-more-service.html">
+        <img src="SIP-Human.png" alt="SIP Trunking" style="cursor: pointer;">
+        </a>
+
+        <h3>SIP Trunking</h3>
+        <!-- <p>Flexible & scalable voice communication</p> -->
+      </div>
+
+      <!-- Card 3 -->
+      <div class="service-card managed">
+        <img src="Technology-services.png " alt="Managed IT">
+        <h3>Managed IT Services</h3>
+        <!-- <p>Expert IT support & operations</p> -->
+      </div>
+
+      <!-- Card 4 -->
+      <!-- <div class="service-card cloud">
+        <img src="Cloud-services.png" alt="Cloud">
+        <h3>Cloud Services</h3>
+        <p>Scalable & secure cloud services</p>
+      </div> -->
+
+      <!-- Card 5 -->
+      <!-- <div class ="service-card security">
+        <img src="Cybersecurity-01.png" alt="Cyber Security" id="Cybersecurity-01">
+        <h3>Cyber Security</h3>
+        <p>Advanced protection for your business</p>
+      </div> -->
+
+      <!-- Card 6 -->
+      <div class="service-card infra">
+        <img src="Datacenter-services.png" alt="Data Center">
+        <h3>Data Center & Infra</h3>
+        <!-- <p>Robust infrastructure for digital growth</p> -->
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ================= End of STPL Section ================= -->
+
+
+<!----*********In Building Section*************-->
+  <!---Building Section-->
+  <section class="inbuilding-section">
+  <div class="inbuilding-container">
+    <div class="inbuilding-image" alt="leftside image">
+      <img src="Builidng-section-background.png" alt="Telecommunication connectivity in a city">
+    </div>
+
+    <div class="inbuilding-text" alt="rightside">
+      <h2>In-Building Solution
+  <!-- <a href="#" class="tooltip">In-Building Solution
+    <span class="tooltip-text"><i class="fa-solid fa-arrow-down"></i> Click here</span>
+  </a> -->
+</h2>
+ <p>
+         <b style="font-size: 1.8rem;"><span style="color:orange;">Sudhana</span>
+  <span style="color:blue;">Telecommunications</span>
+  <span style="color:green;">Private</span>
+  <span style="color:brown;">Limited</span></b> (STPL) provides reliable and effective in-building telecommunication solutions to help organizations stay connected at all times. We understand that smooth communication inside offices, commercial buildings, hospitals, and other facilities is very important for daily operations. Weak signals or poor internet can cause delays, low productivity, and frustration. To solve these problems, our team designs and installs strong in-building networks that make communication simple and reliable.
+
+Our engineers study your building’s structure, check the current network setup, and then plan the best way to improve coverage and speed. We use modern tools and innovative methods to ensure that internet, voice, and data services work without interruptions. Regular performance checks are carried out to maintain high quality and to quickly solve any issues.
+
+STPL also makes sure that all solutions follow building safety rules and telecommunication standards. This way, our customers get services that are safe, legal, and long-lasting. Every building is different, so we create custom solutions that fit the unique needs of each facility. With our experience and expert team, we guarantee reliable connectivity, better performance, and a strong network that supports your business every day.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Recognized Leader Section -->
+<section class="leader-section-recongized" aria-label="Recognized Leader in Telecom Solutions">
+  <div class="leader-container-recongized">
+    <div class="leader-text-recongized">
+      <h2>Recognized Leader in Telecom Solutions</h2>
+      <p><b style="font-size: 1.4rem;"><span style="color:orange;">Sudhana</span>
+        <span style="color:blue;">Telecommunications</span>
+        <span style="color:green;">Private</span>
+        <span style="color:brown;">Limited</span></b> (STPL) is proud to be recognized as a leading provider of telecom solutions.</p>
+    </div>
+    <div class="services-card-recongized">
+      <div class="card-recongized">
+        <div class="tooltip">
+          <img src="dot-logo.png" alt="DOT-Recognized the leader">
+          <span class="tooltip-text">
+            Department of Telecommunications India
+          </span>
+        </div>
+        <h3>DOT</h3>
+      </div>
+      <div class="card-recongized">
+        <div class="tooltip">
+          <img src="trai.jpg" alt="TRAI-Recognized the leader">
+          <span class="tooltip-text">
+            Telecom Regulatory Authority of India
+          </span>
+        </div>
+        <h3>TRAI</h3>
+      </div>
+      <div class="card-recongized">
+        <div class="tooltip">
+          <img src="WPC-Logo.png" alt="WPC-Recognized the leader">
+          <span class="tooltip-text">
+            Wireless Planning & Coordination
+          </span>
+        </div>
+        <h3>WPC</h3>
+      </div>
+
+        <div class="card-recongized">
+        <div class="tooltip">
+          <img src="Trusted-telecom.png" alt="WPC-Recognized the leader">
+          <span class="tooltip-text">
+           Trusted Telecon partner
+          </span>
+        </div>
+        <h3>NSDTS</h3>
+      </div>
+    </div>
+    <!-- <a href="about.html" class="btn-recongized">Know More <i class="fa-solid fa-angles-right" style="margin-left: 8px;"></i></a> -->
+  </div>
+</section>
+<!--------=========================================================---------->
+ <!-- New Section: Call to Action -->
+  <section class="cta-section" aria-label="Call to action">
+    <div class="cta-container">
+      <h2>Ready to Transform Your Connectivity?</h2>
+      <p>Join thousands of businesses trusting Sudhana Telecommunications for reliable, innovative solutions.</p>
+      <a href="business-support.html" class="btn-cta">Get Started Today</a>
+    </div>
+  </section>
+<!----======================================================================-->
+<!-- NEW: Testimonials Section -->
+<section class="testimonials-section" aria-label="Customer testimonials">
+  <div class="testimonial-container">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials-carousel">
+      <div class="testimonial-slide active" role="group" aria-roledescription="testimonial" aria-label="Testimonial 1">
+        <blockquote>
+          <p>"STPL transformed our communication infrastructure with their reliable SIP Trunking solutions. Their support team is outstanding!"</p>
+          <cite>— John Doe, CEO of TechCorp</cite>
+        </blockquote>
+      </div>
+      <div class="testimonial-slide" role="group" aria-roledescription="testimonial" aria-label="Testimonial 2">
+        <blockquote>
+          <p>"The high-speed Internet Leased Lines from STPL have significantly boosted our operational efficiency."</p>
+          <cite>— Jane Smith, CTO of Innovate Ltd</cite>
+        </blockquote>
+      </div>
+      <div class="testimonial-slide" role="group" aria-roledescription="testimonial" aria-label="Testimonial 3">
+        <blockquote>
+          <p>"Their managed IT services are top-notch, allowing us to focus on our core business while they handle our IT needs."</p>
+          <cite>— Alex Brown, IT Manager at GrowEasy</cite>
+        </blockquote>
+      </div>
+    </div>
+    <div class="testimonials-controls">
+      <button class="testimonial-prev" aria-label="Previous testimonial">&#10094;</button>
+      <button class="testimonial-next" aria-label="Next testimonial">&#10095;</button>
+    </div>
+  </div>
+</section>
+
+<!-- The World Tour -->
+<section class="region-section">
+  <div class="region-container">
+    <h1 class="region-title">Top Global Companies Trust Sudhana Telecommunications</h1>
+    <p class="region-subtitle">
+      Discover how organizations worldwide—from startups to global enterprises—use Sudhana to connect and grow.
+    </p>
+  </div>
+  <div class="region-logos">
+    <img src="Alter_Domus.avif" alt="Alter Domus Logo" class="region-logo">
+    <img src="flutter-logo.png" alt="Flutter Logo" class="region-logo">
+    <img src="TDCX - Copy.webp" alt="TDCX Logo" class="region-logo">
+    <img src="Highspot.png" alt="Highspot Logo" class="region-logo">
+    <img src="w3-school.png" alt="W3Schools Logo" class="region-logo">
+    <img src="cognitus-logo - Copy.png" alt="Cognitus Logo" class="region-logo">
+    <img src="insights-software.png" alt="Insight Software Logo" class="region-logo">
+    <img src="Solenis_LOGOO.png" alt="Solenis Logo" class="region-logo">
+  </div>
+</section>
+
+
+</main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- About -->
+      <div class="footer-about">
+        <img src="STPL_LOGO.png" alt="STPL Logo" class="footer-logo" id="footer-logo"/>
+        <p>Sudhana Telecommunications Pvt Ltd (STPL) is committed to delivering secure and efficient messaging solutions globally.</p>
+        <!-- Social Media -->
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Company Links -->
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="company.html">Company</a></li>
+        </ul>
+      </div>
+
+      <!-- Help & Support -->
+      <div class="footer-help">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="FAQ.html">FAQ</a></li>
+          <li><a href="support.html">Customer Support</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <!-- Useful Links -->
+      <div class="footer-help">
+        <h4>Useful Links</h4>
+        <ul>
+         <li><a href="tech-support.html">Techincal Support</a></li>
+          <li><a href="cust-support.html">Customer Support</a></li>
+          <li><a href="business-support.html">Business Support</a></li>
+          <li><a href="company-overview.html">Company Overview</a></li>
+        </ul>
+      </div>
+      
+
+      <!-- Contact -->
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fa-solid fa-envelope"></i> <a href="mailto:admin@stpl.network">admin@stpl.network</a></p>
+            <p>
+      <i class="fa-solid fa-phone"></i>
+      <a href="tel:04045474747">040-45474747</a> 
+      </p>
+      <p>
+        <i class="fa-solid fa-phone"></i> 
+        <a href="tel:+919515999449">+91 9515999449</a>
+      </p>
+        <p>
+          <a href="https://www.google.com/maps/place/SUDHANA+TELECOMMUNICATIONS+PVT+LTD/@17.4550795,78.3604971,15z/data=!3m1!5s0x3bcb93c5c50a6525:0x6e56dd01c3643358!4m6!3m5!1s0x3bcb9319d0e132e1:0x12dcefcb7fe621dd!8m2!3d17.4533191!4d78.3700243!16s%2Fg%2F11ffl8wz2_?entry=tts&shorturl=1" 
+            target="_blank" 
+            style="text-decoration:none; color:inherit; border:none; outline:none;">
+            <i class="fa-solid fa-location-dot"></i> Hyderabad, Telangana, India
+          </a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Sudhana Telecommunications Pvt Ltd. All rights reserved.</p>
+      <ul class="footer-legal">
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="trust.html">Trust</a></li>
+        <li><a href="Cookies.html">Cookie Preferences</a></li>
+        <li><a href="dontsellmyinfo.html">Do Not Sell My Info</a></li>
+      </ul>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Scroll back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

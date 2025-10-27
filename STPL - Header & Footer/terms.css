@@ -1,0 +1,405 @@
+/* ================= HERO / BANNER SECTION ================= */
+
+.hero-banner {
+  position: relative;
+  /* Gradient overlay + background image */
+  background: 
+    linear-gradient(135deg, rgba(30, 58, 138, 0.85) 0%, rgba(151, 181, 231, 0.65) 100%),
+    url("Builidng-grayscale-BG-2.png") center/cover no-repeat;
+  background-size: cover;
+  background-attachment: fixed; /* Parallax effect on scroll */
+  color: white;
+  padding: 6rem 2rem;
+  text-align: center;
+  box-shadow: inset 0 -10px 20px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  animation: gradientShift 12s ease infinite;
+}
+
+/* Subtle animated gradient movement */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%, center; }
+  50% { background-position: 100% 50%, center; }
+  100% { background-position: 0% 50%, center; }
+}
+
+
+/* Dark overlay for readability */
+.hero-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 0;
+}
+
+/* Hero Text Container */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Heading */
+.hero-content h1 {
+  font-size: clamp(2.3rem, 5vw, 1.3rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  animation: fadeSlideIn 1.2s ease forwards;
+  opacity: 0;
+}
+
+/* Paragraph */
+.hero-content p {
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+  line-height: 1.8;
+  margin: 0 auto;
+  animation: fadeSlideIn 1.8s ease forwards;
+  opacity: 0;
+}
+
+/* Highlighted strong text */
+.hero-content strong {
+  color: #ffcb00;
+  font-weight: 700;
+  text-shadow: 0 0 6px rgba(242, 224, 150, 0.7);
+}
+
+/* Text entrance animation */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Glowing border */
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 80%;
+  height: 4px;
+  background: linear-gradient(90deg, #fff, #97b5e7, #1e3a8a, #fff);
+  background-size: 200% auto;
+  border-radius: 2px;
+  animation: glowBorder 6s linear infinite;
+}
+
+@keyframes glowBorder {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 4rem 1.5rem;
+  }
+  h1{
+    font-size: 1.2rem;
+  }
+}
+
+
+/*============= Terms Section */
+.terms-section {
+  padding: 3rem 2rem;
+  /* background-color: white; */
+  max-width: 1400px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); */
+}
+
+.terms-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.terms-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.terms-intro {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #4b5563;
+}
+
+.terms-card {
+  /* background-color: #f9fafb; */
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #3b82f6;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.terms-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.terms-card p {
+  font-size: 1rem;
+  color: #374151;
+}
+
+.terms-details {
+  margin-top: 2rem;
+  /* background-color: #e5e7eb; */
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.terms-details summary {
+  font-weight: 600;
+  cursor: pointer;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.terms-details ul {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.terms-details li {
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+/* Privacy Policy Section */
+.privacy-section {
+  padding: 2rem;
+  /* background-color: #f9fafb; */
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 12px;
+}
+
+.privacy-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.privacy-section p {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+.privacy-section a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.privacy-section a:hover {
+  text-decoration: underline;
+}
+
+/* Acceptable Use Policy Section */
+.aup-section {
+  padding: 2rem;
+  /* background-color: white; */
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); */
+}
+
+.aup-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.aup-section ul {
+  padding-left: 1.5rem;
+}
+
+.aup-section li {
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+/* Billing & Payments Section */
+.billing-section {
+  padding: 2rem;
+  /* background-color: #f9fafb; */
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 12px;
+}
+
+.billing-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.billing-section p {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+/* Legal Section */
+.legal-section {
+  padding: 2rem;
+  /* background-color: white; */
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); */
+}
+
+.legal-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legal-section p {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 2rem;
+  /* background-color: #f9fafb; */
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 12px;
+}
+
+.contact-section h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contact-section p {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+.contact-section ul {
+  padding-left: 1.5rem;
+}
+
+.contact-section li {
+  font-size: 1rem;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.contact-section a {
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-section a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .terms-section {
+    padding: 2rem 1rem;
+  }
+
+  .terms-title {
+    font-size: 1.8rem;
+  }
+
+  .terms-card {
+    padding: 1rem;
+  }
+
+  .privacy-section h2,
+  .aup-section h2,
+  .billing-section h2,
+  .legal-section h2,
+  .contact-section h2 {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 0.9rem;
+  }
+
+  .terms-title {
+    font-size: 1.5rem;
+  }
+
+  .terms-card p {
+    font-size: 0.9rem;
+  }
+
+  .privacy-section p,
+  .aup-section li,
+  .billing-section p,
+  .legal-section p,
+  .contact-section p,
+  .contact-section li {
+    font-size: 0.9rem;
+  }
+}

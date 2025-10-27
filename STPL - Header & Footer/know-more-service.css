@@ -1,0 +1,252 @@
+/* ================= Hero Section ================= */
+section {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+  text-align: center;
+  background-color: #fff;
+}
+.know-section-page{
+  position: relative;
+  background: linear-gradient(135deg, rgba(0, 78, 146, 0.7), rgba(3, 6, 28, 0.9)),url(know-more-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+ }
+
+.main-heading {
+  font-size: 2.4rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  letter-spacing: 0.03em;
+  /* background: linear-gradient(90deg, #1a202c, #2b6cb0); */
+  /* -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+  animation: slideIn 1s ease-out;
+  color: white;
+}
+
+.main-tagline {
+  font-size: 1.22rem;
+  color: #fff;
+  margin: 0 auto 3rem auto;
+  max-width: 800px;
+  opacity: 0.9;
+  animation: fadeIn 1.2s ease-out 0.3s both;
+}
+
+/* Animations */
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* ================= ILL Section (Image Right) ================= */
+.stpl-ill-right,
+.stpl-ill-2-right {
+  padding: 10px 5px;
+  background-color: #fff;
+}
+
+.stpl-ill-right-about,
+.stpl-ill-2-right-about {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Text (left) */
+.stpl-ill-container-left,
+.stpl-ill-2-container-left {
+  flex: 1 1 45%;
+}
+
+.stpl-ill-text-container h1,
+.stpl-ill-2-text-container h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.stpl-ill-text-container p,
+.stpl-ill-2-text-container p {
+  font-size: 1.125rem;
+  color: #555;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* Image (right) */
+.stpl-ill-container-right,
+.stpl-ill-2-container-right {
+  flex: 1 1 45%;
+  text-align: center;
+}
+
+.stpl-ill-image-container img,
+.stpl-ill-2-image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= SIP Section (Image Left) ================= */
+.stpl-sip-left {
+   padding: 10px 5px;
+  background-color: #fff;
+}
+
+.stpl-sip-left-about {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stpl-sip-container-left,
+.stpl-sip-container-right {
+  flex: 1 1 45%;
+}
+
+/* Text (right) */
+.stpl-sip-text-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.stpl-sip-text-container p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+}
+
+/* Image (left) */
+.stpl-sip-image-container img {
+  width: 100%;
+  max-width: 550px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= Cloud Section (Image Left) ================= */
+.stpl-cloud-left {
+   padding: 10px 5px;
+  background-color: #fff;
+}
+
+.stpl-cloud-left-about {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stpl-cloud-container-left,
+.stpl-cloud-container-right {
+  flex: 1 1 45%;
+}
+
+.stpl-cloud-text-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.stpl-cloud-text-container p {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #555;
+  text-align: justify;
+}
+
+.stpl-cloud-image-container img {
+  width: 100%;
+  max-width: 550px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 1024px) {
+  .main-heading { font-size: 2.8rem; }
+  .stpl-ill-text-container h1,
+  .stpl-sip-text-container h1,
+  .stpl-cloud-text-container h1 { font-size: 2rem; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 3rem 1.5rem; }
+  .main-heading { font-size: 2.2rem; }
+  .main-tagline { font-size: 1rem; }
+
+  /* Stack layout for ILL/SIP/Cloud */
+  .stpl-ill-right-about,
+  .stpl-sip-left-about,
+  .stpl-ill-2-right-about,
+  .stpl-cloud-left-about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .stpl-ill-container-left,
+  .stpl-ill-container-right,
+  .stpl-sip-container-left,
+  .stpl-sip-container-right,
+  .stpl-ill-2-container-left,
+  .stpl-ill-2-container-right,
+  .stpl-cloud-container-left,
+  .stpl-cloud-container-right {
+    flex: 1 1 100%;
+  }
+
+  .stpl-ill-text-container h1,
+  .stpl-sip-text-container h1,
+  .stpl-cloud-text-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .stpl-ill-text-container p,
+  .stpl-sip-text-container p,
+  .stpl-cloud-text-container p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-heading { font-size: 1.8rem; }
+  .main-tagline { font-size: 0.9rem; }
+  .stpl-ill-text-container h1,
+  .stpl-sip-text-container h1,
+  .stpl-cloud-text-container h1 {
+    font-size: 1.5rem;
+  }
+  .stpl-ill-text-container p,
+  .stpl-sip-text-container p,
+  .stpl-cloud-text-container p {
+    font-size: 0.9rem;
+  }
+}
